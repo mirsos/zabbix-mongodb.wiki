@@ -1,0 +1,5 @@
+- Added slave lag stats
+- prepared Discovery rules 
+  - search all slaves 
+  - add triggers, check if replag > 10min 
+  - add graph 
